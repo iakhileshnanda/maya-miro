@@ -215,7 +215,7 @@ Simulation data (all posts, opinion shifts, metrics)
 ## Key Files & Folders
 
 ```
-myMayaMIRO/
+maya-miro/
 ├── .env                          # API keys and database credentials
 ├── README.md                     # Project overview
 ├── backend/

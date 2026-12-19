@@ -5,7 +5,7 @@
       <div class="nav-brand" :style="s.navBrand">MAYA MIRO</div>
       <div class="nav-links" :style="s.navLinks">
         <a
-          href="https://github.com/iakhileshnanda/myMayaMIRO"
+          href="https://github.com/iakhileshnanda/maya-miro"
           target="_blank"
           class="github-link"
           :style="s.githubLink"

@@ -134,8 +134,8 @@ You need these installed **before** starting. Here's what each one does:
 ### Step 1 — Clone & Configure
 
 ```bash
-git clone https://github.com/iakhileshnanda/myMayaMIRO.git
-cd myMayaMIRO
+git clone https://github.com/iakhileshnanda/maya-miro.git
+cd maya-miro
 cp .env.example .env
 ```
 
@@ -370,7 +370,7 @@ After the report, you can chat with any individual agent. Ask questions like:
 ## Project Structure
 
 ```
-myMayaMIRO/
+maya-miro/
 |
 |-- .env                              # Your API keys and database credentials (never commit this)
 |-- .env.example                      # Template for .env (safe to commit)
@@ -578,7 +578,7 @@ NVIDIA NIM free tier gives limited credits. To reduce usage:
 |----------|------|
 | **Original MiroFish** | [github.com/666ghj/MiroFish](https://github.com/666ghj/MiroFish) |
 | **MiroFish-Offline fork** | [github.com/nikmcfly/MiroFish-Offline](https://github.com/nikmcfly/MiroFish-Offline) |
-| **Maya MIRO (this repo)** | [github.com/iakhileshnanda/myMayaMIRO](https://github.com/iakhileshnanda/myMayaMIRO) |
+| **Maya MIRO (this repo)** | [github.com/iakhileshnanda/maya-miro](https://github.com/iakhileshnanda/maya-miro) |
 | **NVIDIA NIM** | [integrate.api.nvidia.com](https://integrate.api.nvidia.com) |
 | **Neo4j Aura** | [neo4j.com/cloud/aura-free](https://neo4j.com/cloud/aura-free/) |
 | **CAMEL-AI / OASIS** | [github.com/camel-ai/camel](https://github.com/camel-ai/camel) |
